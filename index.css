@@ -1,0 +1,548 @@
+body {
+    background-color: #61a076;
+    display: flex;
+    justify-content: center;
+}
+.btn-up {
+    position: fixed;
+    right: 80px;
+    bottom: 100px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    opacity: 0;
+    animation: appear 0.3s ease-in-out forwards;
+}
+.btn-up::before {
+    content: "";
+    width: 80px;
+    height: 80px;
+    background: transparent no-repeat center center;
+    background-size: 100% 100%;
+    background-image: url('logo/стрэлочка.jpg');
+    border-radius: 50%;
+}
+.btn-up_hide {
+    animation: disappear 0.3s ease-in-out forwards;
+    visibility: hidden;
+    transition: 0.3s;
+}
+@keyframes appear {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes disappear {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+@font-face {
+    font-family: 'Century Gothic';
+    src: url('/fonts/Century Gothic/centurygothic.ttf'); /* IE9 Compat Modes */
+    src: url('/fonts/Century Gothic/centurygothic.ttf') format('embedded-opentype'), /* IE6-IE8 */
+         url('/fonts/Century Gothic/centurygothic.ttf') format('woff2'), /* Super Modern Browsers */
+         url('/fonts/Century Gothic/centurygothic.ttf') format('woff'), /* Pretty Modern Browsers */
+         url('/fonts/Century Gothic/centurygothic.ttf') format('truetype'), /* Safari, Android, iOS */
+         url('/fonts/Century Gothic/centurygothic.ttf') format('svg'); /* Legacy iOS */
+      }
+@media screen and (min-width: 1800px){
+    header{
+        width: 1200px;
+    }
+    .headline{
+        width: 1150px;
+    }
+    .btn-up {
+        right: 80px;
+        bottom: 60px;
+    }
+    .nav-info{
+        margin-left: 30px;
+        margin-top: 10px;
+        width: 1000px;
+    }
+    .navbuttons{
+        font-size: 18px;
+        width: 200px;
+        height: 60px;
+    }
+    .ininfo{
+        width: 200px;
+        height: 60px;
+    }
+    footer{
+        width: 1200px;
+        height: 90px;
+    }
+    .footbuttons{
+        font-size: 18px;
+        width: 300px;
+        height: 70px;
+    }
+    footer .ininfo{
+        width: 400px;
+        height: 70px;
+        margin-top: 10px;
+    }
+    .iat{
+        height: 750px;
+    }
+    .img-trc-in{
+        height: 400px;
+    }
+    .text-about{
+        width: 960px;
+    }
+    .news-block{
+        grid-template-columns: repeat(3, 400px);
+        height: 300px;
+    }
+    .promotion-block{
+        grid-template-columns: repeat(3, 372px);
+    }
+    .promotion{
+        grid-template-columns: repeat(2, 186px);
+    }
+    .promotion img{
+        width: 186px;
+    }
+    .shop-block{
+        height: 770px;
+        grid-template-columns: repeat(3, 373px);
+    }
+    .shop{
+        grid-template-columns: 170px 160px;
+        height: 170px;
+    }
+    .shop img{
+        width: 160px;
+    }
+    .shish{
+        left: 88.5%;
+    }
+    .shish img{
+        width: 150px;
+    }
+}
+@media screen and (min-width: 1501px) and (max-width: 1800px){
+    header{
+        width: 1200px;
+    }
+    .headline{
+        width: 1150px;
+    }
+    .btn-up {
+        right: 60px;
+        bottom: 60px;
+    }
+    .nav-info{
+        margin-left: 30px;
+        margin-top: 10px;
+        width: 1000px;
+    }
+    .navbuttons{
+        font-size: 18px;
+        width: 200px;
+        height: 60px;
+    }
+    .ininfo{
+        width: 200px;
+        height: 60px;
+    }
+    footer{
+        width: 1200px;
+        height: 90px;
+    }
+    .footbuttons{
+        font-size: 18px;
+        width: 300px;
+        height: 70px;
+    }
+    footer .ininfo{
+        width: 400px;
+        height: 70px;
+        margin-top: 10px;
+    }
+    .iat{
+        height: 750px;
+    }
+    .img-trc-in{
+        height: 390px;
+    }
+    .text-about{
+        width: 960px;
+    }
+    .news-block{
+        grid-template-columns: repeat(3, 400px);
+        height: 300px;
+    }
+    .promotion-block{
+        grid-template-columns: repeat(3, 372px);
+    }
+    .promotion{
+        grid-template-columns: repeat(2, 186px);
+    }
+    .promotion img{
+        width: 186px;
+    }
+    .shop-block{
+        height: 770px;
+        grid-template-columns: repeat(3, 373px);
+    }
+    .shop{
+        grid-template-columns: 170px 160px;
+        height: 170px;
+    }
+    .shop img{
+        width: 160px;
+    }
+    .shish{
+        left: 88.5%;
+    }
+    .shish img{
+        width: 150px;
+    }
+}
+@media screen and (min-width: 1281px) and (max-width: 1500px){
+    header{
+        width: 1100px;
+    }
+    .headline{
+        width: 1050px;
+    }
+    .btn-up {
+        right: 60px;
+        bottom: 60px;
+    }
+    .nav-info{
+        margin-left: 15px;
+        margin-top: 5px;
+        width: 900px;
+    }
+    .navbuttons{
+        font-size: 16px;
+        width: 180px;
+        height: 55px;
+    }
+    .ininfo{
+        width: 180px;
+        height: 55px;
+    }
+    footer{
+        width: 1100px;
+        height: 80px;
+    }
+    .footbuttons{
+        font-size: 17px;
+        width: 280px;
+        height: 60px;
+    }
+    footer .ininfo{
+        font-size: 17px;
+        width: 380px;
+        height: 60px;
+    }
+    .iat{
+        height: 820px;
+    }
+    .img-trc-in{
+        height: 360px;
+    }
+    .text-about{
+        width: 870px;
+    }
+    .news-block{
+        grid-template-columns: repeat(3, 365px);
+        height: 300px;
+    }
+    .promotion-block{
+        grid-template-columns: repeat(3, 340px);
+    }
+    .promotion{
+        grid-template-columns: repeat(2, 170px);
+    }
+    .promotion img{
+        width: 170px;
+    }
+    .shop-block{
+        height: 770px;
+        grid-template-columns: repeat(3, 340px);
+    }
+    .shop{
+        grid-template-columns: 170px 160px;
+        height: 170px;
+    }
+    .shop img{
+        width: 160px;
+    }
+    .shish{
+        left: 89%;
+    }
+    .shish img{
+        width: 120px;
+    }
+}
+@media screen and (max-width: 1280px){
+    header{
+        width: 1000px;
+    }
+    .headline{
+        width: 950px;
+        padding-bottom: 400px;
+    }
+    .btn-up {
+        right: 35px;
+        bottom: 90px;
+    }
+    .btn-up::before {
+        width: 70px;
+        height: 70px;
+    }
+    .nav-info{
+        margin-left: 15px;
+        width: 800px;
+    }
+    .navbuttons{
+        font-size: 16px;
+        width: 160px;
+        height: 50px;
+    }
+    .ininfo{
+        width: 160px;
+        height: 50px;
+    }
+    footer{
+        width: 1000px;
+        height: 80px;
+    }
+    .footbuttons{
+        font-size: 16px;
+        width: 280px;
+        height: 60px;
+    }
+    footer .ininfo{
+        font-size: 16px;
+        width: 380px;
+        height: 60px;
+    }
+    .iat{
+        margin-top: 15px;
+        height: 800px;
+    }
+    .img-trc-in{
+        height: 340px;
+    }
+    .text-about{
+        width: 800px;
+    }
+    .news-block{
+        grid-template-columns: repeat(3, 333px);
+        height: 300px;
+    }
+    .promotion-block{
+        grid-template-columns: repeat(3, 305px);
+    }
+    .promotion{
+        grid-template-columns: repeat(2, 150px);
+    }
+    .promotion img{
+        width: 150px;
+    }
+    .shop-block{
+        height: 870px;
+        grid-template-columns: repeat(3, 305px);
+        font-size: 15px;
+    }
+    .shop{
+        grid-template-columns: 145px 160px;
+        height: 200px;
+    }
+    .shop img{
+        width: 145px;
+    }
+    .shish{
+        left: 89.5%;
+    }
+    .shish img{
+        width: 120px;
+    }
+    
+}
+header{
+    display: grid;
+    grid-template-columns: 160px auto;
+    height: 160px;
+    font-family: 'Century Gothic';
+    font-weight: bold;
+    background-color: #f0f8e9;
+    border: 1.5px solid black;
+    transition: 0.5s;
+}
+.nav-info{
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-rows: repeat(2, 1fr);
+}
+.navbuttons{
+    text-align: center;
+    border: 1.5px solid black;
+    background-color: white;
+    transition: 0.5s;
+}
+.navbuttons:hover{
+    transform: scale(1.05);
+    background-color: #588F27;
+    color: white;
+}
+.ininfo{
+    text-align: center;
+    vertical-align: middle;
+}
+#ttl{
+    background-color: #588F27;
+    color: white;
+}
+footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    transition: 0.5s;
+    font-family: 'Century Gothic';
+    background-color: #f0f8e9;
+    border: 1.5px solid black;
+    margin-top: 40px;
+}
+.footbuttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1.5px solid black;
+    background-color: white;
+    transition: 0.5s;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+.footbuttons:hover{
+    transform: scale(1.05);
+    background-color: #588F27;
+    color: white;
+}
+.basement{
+    height: 120px;
+}
+.headline{
+    display: inline-block;
+    font-family: 'Century Gothic';
+    font-size: 40px;
+    height: 50px;
+    margin-left: 50px;
+    padding-bottom: 45px;
+}
+.headline p{
+    word-wrap: break-word;
+}
+.iat{
+    display: grid;
+    grid-template-rows: auto auto;
+    background-color: #f0f8e9;
+    border: 1px solid black;
+}
+.img-trc{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.text-about{
+    display:flex;
+    justify-content: center;
+    font-size: 17px;
+    margin:-10px 3% 0px 10%;
+    box-sizing: content-box;
+}
+.in-trc{
+    margin-left: -25px;
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.news-block{
+    display: grid;
+    background-color: #f0f8e9;
+    border: 1px solid black;
+}
+.news{
+    margin: 20px;
+    display: grid;
+    grid-template-rows: auto auto;
+    border: 1px solid black;
+    height: 260px;
+    background-color: white;
+}
+.news div{
+    box-sizing: border-box;
+}
+.news p{
+    text-align: center;
+    margin: 5px;
+}
+.news img{
+    width: 100%;
+}
+.promotion-block{
+    display: grid;
+    background-color: #f0f8e9;
+    border: 1px solid black;
+    gap: 20px;
+    padding: 20px;
+}
+.for-form{
+    background-color: #f0f8e9;
+    border: 1px solid black;
+}
+.arenda{
+    margin-top: 20px;
+    width: 700px;
+    background-color: #f0f8e9;
+    border: 1px solid black;
+    margin: 0 auto;
+}
+.shop-block{
+    background-color: #f0f8e9;
+    border: 1px solid black;
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+}
+.shop{
+    display: grid;
+    background-color: #ffffff;
+    border: 1px solid black;
+    box-sizing: content-box;
+}
+.shop-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+.shop-logo{
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+}
+.shish{
+    position: absolute;
+}

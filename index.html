@@ -1,12 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Пример HTML-документа</title>
-</head>
-<body>
-    <h1>Заголовок страницы</h1>
-    <p>Это пример простого HTML-документа.</p>
-</body>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>ТРЦ "Шишка"</title>
+        <link rel="stylesheet" href="index.css">
+        <script src="buttonup.js"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div class="main"> <!--Вертикальный блок с информацией-->
+            <div class="btn-up btn-up_hide"></div>
+
+            <header> <!--Шапка сайта-->
+                <div style="width: 160px;"> <!--Лого-->
+                    <img src="logo/Лого(Без фона).png" alt="Логотип сайта" style="height: 160px;">
+                </div>
+                <div class="nav-info"> <!--Часть с навигацией и инфой-->
+                    <div class="ininfo"><p> </p></div>
+                    <div class="ininfo"><p>САНКТ-ПЕТЕРБУРГ<br>УЛ.ПЯТОГО КОЛЕСА 13/2</p></div>
+                    <div class="ininfo"><p>+7-921-637-82-21</p></div>
+                    <div class="ininfo"><p>КАЖДЫЙ ДЕНЬ<br>С 10:00 ДО 22:00</p></div>
+                        
+                    <div class="navbuttons" id="ttl"><p>ГЛАВНАЯ</p></div>
+                    <a href="Otrs.html"><div class="navbuttons"><p>О ТРЦ</p></div></a>
+                    <a href="Shops.html"><div class="navbuttons"><p>МАГАЗИНЫ</p></div></a>
+                    <a href="Cinema.html"><div class="navbuttons"><p>КИНОТЕАТР</p></div></a>
+                </div>
+            </header>
+
+            <div> <!--body (верх)-->
+                <div class="headline"><p>НОВОСТИ</p></div>
+
+                <div class="news-block"> <!--Блок с новостями-->
+                    <div class="news">
+                        <div><img src="Photos/Новость 1.png" alt=""></div>
+                        <div><p>С ДНЕМ ВЕЛИКОЙ ПОБЕДЫ!<br>Всю неделю скидки ветеранам до 50%</p></div>
+                    </div>
+                    <div class="news">
+                        <div><img src="Photos/Новость 2.png" alt=""></div>
+                        <div><p>Наш ТРЦ поздравляет всех посетителей С ДНЕМ ТРУДА!</p></div>
+                    </div>
+                    <div class="news">
+                        <div><img src="Photos/Bukvoed.jpg" alt=""></div>
+                        <div><p>Магазин “Буквоед” открылся после ремонта!</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div> <!--body (низ)-->
+                <div class="headline"><p>АКЦИИ</p></div>
+                <div class="promotion-block"> <!--Блок с акциями-->
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://www.dns-shop.ru"><img src="logo/DNS.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>При покупке ДВУХ телефонов ПОЛОВИНА чехла в подарок!</p></div>
+                    </div>
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://www.bookvoed.ru"><img src="logo/bukvoed.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>При покупке двух книг русских классиков третья в подарок!</p></div>
+                    </div>
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://leonardo.ru"><img src="logo/Leonardo.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>Скидки на холсты из шерсти сутулой собаки 30%</p></div>
+                    </div>
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://sunlight.net"><img src="logo/Sunlight.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>Закрытие магазина и ликвидации коллекций со скидкой до 90 %</p></div>
+                    </div>
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://1000i1sumka.ru"><img src="logo/1000_sumka.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>По шестым четвергам месяца вторая сумка в подарок</p></div>
+                    </div>
+
+                    <div class="shop">
+                        <div class="shop-logo"><a href="https://raschyoska.ru"><img src="logo/Rascheska.png" alt="Логотип магазина"></a></div>
+                        <div class="shop-text"><p>Детям до 6 лет скидка 50%</p></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <footer> <!--Подвал-->
+                <a href="https://forms.gle/1UKdEmZgaCA3HPFDA"><div class="footbuttons"><p>Форма для отзыва</p></div></a>
+                <a href="Form.html"><div class="footbuttons"><p>Форма для заявки на аренду помещения</p></div></a>
+                <div class="ininfo"><p>Телефон администрации комплекса: <br> +7-921-637-82-21 Биробиджан</p></div>
+            </footer>
+            
+            <div class="basement"> </div>
+        </div>
+    </body>
 </html>
